@@ -16,7 +16,7 @@ export function removeToken() {
 export function login(username, password) {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
-      if (username === 'admin' && password === 'password') {
+      if (username === 'admin' && password === 'admin') {
         const fakeToken = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.demo.payload'
         saveToken(fakeToken)
         resolve({ token: fakeToken })
