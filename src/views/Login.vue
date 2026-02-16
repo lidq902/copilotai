@@ -62,7 +62,7 @@ export default {
 
     function fillDemo() {
       form.value.username = 'admin'
-      form.value.password = 'admin123'
+      form.value.password = 'admin'
     }
 
     return { form, rules, loginForm, onSubmit, loading, fillDemo }
